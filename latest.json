@@ -1,17 +1,17 @@
 {
- "scanned_at": "2026-12-06T14:19:21+00:00",
+ "scanned_at": "2026-12-07T01:17:22+00:00",
  "sources": {
   "Tesla": {
    "status": "ok",
-   "count": 179
+   "count": 65
   },
   "Autotrader": {
    "status": "ok",
-   "count": 305
+   "count": 307
   },
   "eBay": {
    "status": "ok",
-   "count": 30
+   "count": 25
   },
   "Craigslist": {
    "status": "ok",
@@ -19,7 +19,7 @@
   },
   "Facebook": {
    "status": "ok",
-   "count": 11
+   "count": 12
   },
   "Cars.com": {
    "status": "failed",
@@ -31,30 +31,6 @@
   }
  },
  "rows": [
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF651140",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26200,
-   "miles": 34950,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF651140"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF682542",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26500,
-   "miles": 37883,
-   "distance_mi": null,
-   "location": "Encinitas",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF682542"
-  },
   {
    "listing_id": "tesla-5YJ3E1EA5PF404302",
    "source": "Tesla",
@@ -92,30 +68,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF709653"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA7PF684692",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26700,
-   "miles": 39215,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF684692"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF677878",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26700,
-   "miles": 44085,
-   "distance_mi": null,
-   "location": "UPLAND",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF677878"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA3PF687802",
    "source": "Tesla",
    "year": 2023,
@@ -140,6 +92,30 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF684870"
   },
   {
+   "listing_id": "tesla-5YJ3E1EA8PF677878",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26700,
+   "miles": 44085,
+   "distance_mi": null,
+   "location": "UPLAND",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF677878"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA7PF684692",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26700,
+   "miles": 39215,
+   "distance_mi": null,
+   "location": "Norwalk",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF684692"
+  },
+  {
    "listing_id": "tesla-5YJ3E1EA5PF685789",
    "source": "Tesla",
    "year": 2023,
@@ -152,16 +128,16 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF685789"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA1PF432274",
+   "listing_id": "tesla-5YJ3E1EA1PF684476",
    "source": "Tesla",
    "year": 2023,
    "trim": "RWD",
    "price": 26800,
-   "miles": 36394,
+   "miles": 36191,
    "distance_mi": null,
-   "location": "West Covina",
+   "location": "Irvine",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF432274"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF684476"
   },
   {
    "listing_id": "tesla-5YJ3E1EA3PF685581",
@@ -176,16 +152,16 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF685581"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA1PF684476",
+   "listing_id": "tesla-5YJ3E1EA1PF432274",
    "source": "Tesla",
    "year": 2023,
    "trim": "RWD",
    "price": 26800,
-   "miles": 36191,
+   "miles": 36394,
    "distance_mi": null,
-   "location": "Irvine",
+   "location": "West Covina",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF684476"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF432274"
   },
   {
    "listing_id": "tesla-5YJ3E1EAXPF674643",
@@ -260,18 +236,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF679565"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA7PF683316",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27100,
-   "miles": 18628,
-   "distance_mi": null,
-   "location": "Irvine",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF683316"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA7PF646041",
    "source": "Tesla",
    "year": 2023,
@@ -294,258 +258,6 @@
    "location": "Montebello",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF708504"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF688907",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27400,
-   "miles": 48461,
-   "distance_mi": null,
-   "location": "Montebello",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF688907"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF679643",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27400,
-   "miles": 26904,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF679643"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF686105",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27500,
-   "miles": 36950,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF686105"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF691201",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27500,
-   "miles": 45549,
-   "distance_mi": null,
-   "location": "Montebello",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF691201"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA5PF698350",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27600,
-   "miles": 29978,
-   "distance_mi": null,
-   "location": "Irvine",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF698350"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF686884",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27600,
-   "miles": 35123,
-   "distance_mi": null,
-   "location": "Ontario",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF686884"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF684865",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27600,
-   "miles": 27913,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF684865"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF555746",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27700,
-   "miles": 26670,
-   "distance_mi": null,
-   "location": "Irvine",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF555746"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF657363",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27700,
-   "miles": 21306,
-   "distance_mi": null,
-   "location": "LONG BEACH",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF657363"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA5PF615273",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27700,
-   "miles": 53443,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF615273"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF688625",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27700,
-   "miles": 35896,
-   "distance_mi": null,
-   "location": "Encinitas",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF688625"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF653857",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27700,
-   "miles": 23300,
-   "distance_mi": null,
-   "location": "Irvine",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF653857"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF692324",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27800,
-   "miles": 32945,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF692324"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF676247",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27800,
-   "miles": 34739,
-   "distance_mi": null,
-   "location": "UPLAND",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF676247"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF683308",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27900,
-   "miles": 29298,
-   "distance_mi": null,
-   "location": "Camarillo",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF683308"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF684148",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28000,
-   "miles": 20343,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF684148"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF686018",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28000,
-   "miles": 51306,
-   "distance_mi": null,
-   "location": "Ontario",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF686018"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF681076",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28000,
-   "miles": 29523,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF681076"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF418571",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28100,
-   "miles": 48787,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF418571"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF716038",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28100,
-   "miles": 27612,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF716038"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA5PF671391",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28100,
-   "miles": 44708,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF671391"
   },
   {
    "listing_id": "tesla-5YJ3E1EA7PF686832",
@@ -572,18 +284,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF685120"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA5PF713932",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28400,
-   "miles": 34684,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF713932"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EBXPF629100",
    "source": "Tesla",
    "year": 2023,
@@ -596,6 +296,18 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EBXPF629100"
   },
   {
+   "listing_id": "tesla-5YJ3E1EA5PF713932",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28400,
+   "miles": 34684,
+   "distance_mi": null,
+   "location": "North Hollywood",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF713932"
+  },
+  {
    "listing_id": "tesla-5YJ3E1EA3PF684964",
    "source": "Tesla",
    "year": 2023,
@@ -603,7 +315,7 @@
    "price": 28400,
    "miles": 30092,
    "distance_mi": null,
-   "location": "Norwalk",
+   "location": "San Diego",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF684964"
   },
@@ -704,18 +416,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF697619"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA0PF693296",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28900,
-   "miles": 13174,
-   "distance_mi": null,
-   "location": "Norwalk",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF693296"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA7PF692629",
    "source": "Tesla",
    "year": 2023,
@@ -800,18 +500,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EB9PF667692"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA9PF693622",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29500,
-   "miles": 54937,
-   "distance_mi": null,
-   "location": "Ontario",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF693622"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA9PF688307",
    "source": "Tesla",
    "year": 2023,
@@ -824,6 +512,18 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF688307"
   },
   {
+   "listing_id": "tesla-5YJ3E1EA9PF693622",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29500,
+   "miles": 54937,
+   "distance_mi": null,
+   "location": "Ontario",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF693622"
+  },
+  {
    "listing_id": "tesla-5YJ3E1EA9PF688260",
    "source": "Tesla",
    "year": 2023,
@@ -831,7 +531,7 @@
    "price": 29500,
    "miles": 35948,
    "distance_mi": null,
-   "location": "Norwalk",
+   "location": "Irvine",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF688260"
   },
@@ -843,7 +543,7 @@
    "price": 29500,
    "miles": 21917,
    "distance_mi": null,
-   "location": "Ontario",
+   "location": "UPLAND",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF683245"
   },
@@ -884,18 +584,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF561828"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA0PF687756",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29700,
-   "miles": 17226,
-   "distance_mi": null,
-   "location": "North Hollywood",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF687756"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA1PF683375",
    "source": "Tesla",
    "year": 2023,
@@ -906,6 +594,18 @@
    "location": "North Hollywood",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF683375"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA0PF687756",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29700,
+   "miles": 17226,
+   "distance_mi": null,
+   "location": "North Hollywood",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF687756"
   },
   {
    "listing_id": "tesla-5YJ3E1EAXPF692267",
@@ -932,6 +632,66 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF651845"
   },
   {
+   "listing_id": "tesla-5YJ3E1EA0PF575412",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29900,
+   "miles": 32644,
+   "distance_mi": null,
+   "location": "Montebello",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF575412"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA3PF692949",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29900,
+   "miles": 40524,
+   "distance_mi": null,
+   "location": "North Hollywood",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF692949"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA9PF690137",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29900,
+   "miles": 30501,
+   "distance_mi": null,
+   "location": "Ontario",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF690137"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA4PF678638",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29900,
+   "miles": 22438,
+   "distance_mi": null,
+   "location": "North Hollywood",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF678638"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA8PF685141",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 30000,
+   "miles": 21106,
+   "distance_mi": null,
+   "location": "Montebello",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF685141"
+  },
+  {
    "listing_id": "tesla-5YJ3E1EA7PF669450",
    "source": "Tesla",
    "year": 2023,
@@ -949,7 +709,7 @@
    "year": 2023,
    "trim": "RWD",
    "price": 27400,
-   "miles": 42621,
+   "miles": 42629,
    "distance_mi": null,
    "location": "McClellan Park",
    "battery_ok": null,
@@ -980,18 +740,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF687843"
   },
   {
-   "listing_id": "tesla-5YJ3E1EAXPF696819",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27900,
-   "miles": 32277,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF696819"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA9PF676741",
    "source": "Tesla",
    "year": 2023,
@@ -1002,6 +750,18 @@
    "location": "Clifton",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF676741"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA3PF675326",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28000,
+   "miles": 28585,
+   "distance_mi": null,
+   "location": "Colma",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF675326"
   },
   {
    "listing_id": "tesla-5YJ3E1EA4PF579317",
@@ -1028,18 +788,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF669712"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA3PF675326",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28100,
-   "miles": 28585,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF675326"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA5PF701974",
    "source": "Tesla",
    "year": 2023,
@@ -1062,1122 +810,6 @@
    "location": "Baltimore",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF675426"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF699145",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28300,
-   "miles": 24590,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF699145"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF686388",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28400,
-   "miles": 37215,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF686388"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF677556",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28500,
-   "miles": 31773,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF677556"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF663852",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28500,
-   "miles": 35986,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF663852"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF692379",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28500,
-   "miles": 27155,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF692379"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF677170",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28600,
-   "miles": 49666,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF677170"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF672884",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28700,
-   "miles": 44279,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF672884"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF680474",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28700,
-   "miles": 27321,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF680474"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF677163",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29000,
-   "miles": 32105,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF677163"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF688608",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29200,
-   "miles": 25361,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF688608"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF702665",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29300,
-   "miles": 32337,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF702665"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF678358",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29300,
-   "miles": 22107,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF678358"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF430369",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29400,
-   "miles": 43035,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF430369"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF648797",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29600,
-   "miles": 30651,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF648797"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF669568",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29600,
-   "miles": 39591,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF669568"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF697984",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29700,
-   "miles": 28039,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF697984"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF691875",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29700,
-   "miles": 26725,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF691875"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF680232",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29700,
-   "miles": 40447,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF680232"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF708997",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29800,
-   "miles": 33286,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF708997"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB9PF701663",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 29900,
-   "miles": 57861,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB9PF701663"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF681697",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29900,
-   "miles": 26322,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF681697"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF673291",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29900,
-   "miles": 46185,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF673291"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF556043",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29900,
-   "miles": 32356,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF556043"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF678021",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30000,
-   "miles": 32334,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF678021"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF677134",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30000,
-   "miles": 35951,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF677134"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF675665",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30000,
-   "miles": 24225,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF675665"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF673145",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30100,
-   "miles": 33856,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF673145"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF673279",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30100,
-   "miles": 40007,
-   "distance_mi": null,
-   "location": "Gilroy",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF673279"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF676502",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30100,
-   "miles": 38464,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF676502"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF702466",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30200,
-   "miles": 26711,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF702466"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB9PF691121",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 30200,
-   "miles": 72879,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB9PF691121"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF677650",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30200,
-   "miles": 20558,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF677650"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF678768",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30200,
-   "miles": 22532,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF678768"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF625699",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30300,
-   "miles": 36572,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF625699"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF695572",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30600,
-   "miles": 29191,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF695572"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF684278",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30600,
-   "miles": 43893,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF684278"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF688301",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30600,
-   "miles": 28244,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF688301"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF698211",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30600,
-   "miles": 33015,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF698211"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF689422",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30600,
-   "miles": 28082,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF689422"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF576966",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30700,
-   "miles": 23488,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF576966"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF697054",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30800,
-   "miles": 29764,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF697054"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF681882",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30800,
-   "miles": 27759,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF681882"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF672523",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30900,
-   "miles": 35459,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF672523"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF682094",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30900,
-   "miles": 44099,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF682094"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA0PF672125",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31000,
-   "miles": 23690,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF672125"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF696234",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31000,
-   "miles": 27559,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF696234"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF669355",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31000,
-   "miles": 43632,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF669355"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF663170",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31100,
-   "miles": 22095,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF663170"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF691832",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31300,
-   "miles": 11736,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF691832"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF702670",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31300,
-   "miles": 24050,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF702670"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7PF677077",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31300,
-   "miles": 35122,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF677077"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF689610",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31300,
-   "miles": 37945,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF689610"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF696679",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31400,
-   "miles": 25896,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF696679"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA2PF680615",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31500,
-   "miles": 17109,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF680615"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF682514",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31500,
-   "miles": 16588,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF682514"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXPF674707",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31600,
-   "miles": 25068,
-   "distance_mi": null,
-   "location": "Winfield Township",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXPF674707"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF698681",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31700,
-   "miles": 27917,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF698681"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF674911",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31800,
-   "miles": 24526,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF674911"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA5PF687221",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 31900,
-   "miles": 23099,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF687221"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB2PF662169",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 31900,
-   "miles": 47714,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB2PF662169"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA9PF700584",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 32300,
-   "miles": 33454,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF700584"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8PF689108",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 32300,
-   "miles": 18289,
-   "distance_mi": null,
-   "location": "Winfield Township",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF689108"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF687744",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 32500,
-   "miles": 29677,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF687744"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA5PF681631",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 32600,
-   "miles": 8295,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF681631"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF691914",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 32700,
-   "miles": 18843,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF691914"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA3PF684317",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 33800,
-   "miles": 16635,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA3PF684317"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB4PF670709",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34100,
-   "miles": 43834,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB4PF670709"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EBXPF661917",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34400,
-   "miles": 44095,
-   "distance_mi": null,
-   "location": "Winfield Township",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EBXPF661917"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB8PF685469",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34400,
-   "miles": 59939,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB8PF685469"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB7PF666119",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34500,
-   "miles": 33345,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB7PF666119"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB2PF658882",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34600,
-   "miles": 36046,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB2PF658882"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB6PF704911",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34700,
-   "miles": 41575,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB6PF704911"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB9PF682760",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34800,
-   "miles": 34363,
-   "distance_mi": null,
-   "location": "Fresno",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB9PF682760"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB3PF698551",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 34900,
-   "miles": 42954,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB3PF698551"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB1PF712334",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 35000,
-   "miles": 41256,
-   "distance_mi": null,
-   "location": "Fresno",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB1PF712334"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB1PF659442",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 35000,
-   "miles": 32215,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB1PF659442"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB9PF694245",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 35500,
-   "miles": 26426,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB9PF694245"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXRF749912",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 36000,
-   "miles": 35126,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXRF749912"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA7RF743453",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 36100,
-   "miles": 35724,
-   "distance_mi": null,
-   "location": "Gilroy",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7RF743453"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB1PF707845",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 36800,
-   "miles": 29875,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB1PF707845"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB7PF665889",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 36900,
-   "miles": 21070,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB7PF665889"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1RF745229",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 37200,
-   "miles": 29839,
-   "distance_mi": null,
-   "location": "Colma",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1RF745229"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1RF765075",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 37300,
-   "miles": 20007,
-   "distance_mi": null,
-   "location": "McClellan Park",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1RF765075"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EAXRF785244",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 38200,
-   "miles": 27549,
-   "distance_mi": null,
-   "location": "Gilroy",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EAXRF785244"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB7PF690209",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 38200,
-   "miles": 24969,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB7PF690209"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB7RF753862",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 38400,
-   "miles": 88467,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB7RF753862"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB4PF693889",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 39400,
-   "miles": 8146,
-   "distance_mi": null,
-   "location": "Fremont",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB4PF693889"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA8RF825109",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 39600,
-   "miles": 14944,
-   "distance_mi": null,
-   "location": "Gilroy",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8RF825109"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB7PF694602",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 39700,
-   "miles": 11838,
-   "distance_mi": null,
-   "location": "Clifton",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB7PF694602"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EBXPF673534",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 40300,
-   "miles": 12338,
-   "distance_mi": null,
-   "location": "Winfield Township",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EBXPF673534"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB6RF795262",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 40700,
-   "miles": 32318,
-   "distance_mi": null,
-   "location": "Winfield Township",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB6RF795262"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB0RF826800",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 41600,
-   "miles": 26673,
-   "distance_mi": null,
-   "location": "Baltimore",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB0RF826800"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EB2RF808394",
-   "source": "Tesla",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 42000,
-   "miles": 31362,
-   "distance_mi": null,
-   "location": "Fresno",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB2RF808394"
   },
   {
    "listing_id": "at-764612885",
@@ -2574,18 +1206,6 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/792670456"
-  },
-  {
-   "listing_id": "at-792678347",
-   "source": "Autotrader",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 24120,
-   "miles": 99000,
-   "distance_mi": 11,
-   "location": "",
-   "battery_ok": false,
-   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792678347"
   },
   {
    "listing_id": "at-792698434",
@@ -3060,7 +1680,7 @@
    "source": "Autotrader",
    "year": 2022,
    "trim": "Long Range",
-   "price": 22725,
+   "price": 23710,
    "miles": 84000,
    "distance_mi": 21,
    "location": "",
@@ -3870,18 +2490,6 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/795832559"
-  },
-  {
-   "listing_id": "at-795832660",
-   "source": "Autotrader",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26568,
-   "miles": 45000,
-   "distance_mi": 15,
-   "location": "",
-   "battery_ok": false,
-   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795832660"
   },
   {
    "listing_id": "at-795895307",
@@ -5840,52 +4448,52 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/797940460"
   },
   {
-   "listing_id": "ebay-820238949056",
-   "source": "eBay",
+   "listing_id": "at-797950021",
+   "source": "Autotrader",
    "year": 2023,
-   "trim": "Unconfirmed",
+   "trim": "RWD",
    "price": null,
-   "miles": null,
-   "distance_mi": null,
+   "miles": 43000,
+   "distance_mi": 9,
    "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820238949056"
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797950021"
   },
   {
-   "listing_id": "ebay-820361510238",
-   "source": "eBay",
+   "listing_id": "at-797951658",
+   "source": "Autotrader",
    "year": 2023,
-   "trim": "Unconfirmed",
-   "price": null,
-   "miles": null,
-   "distance_mi": null,
+   "trim": "RWD",
+   "price": 32249,
+   "miles": 8000,
+   "distance_mi": 26,
    "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820361510238"
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797951658"
   },
   {
-   "listing_id": "ebay-820347264036",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": null,
-   "miles": null,
-   "distance_mi": null,
+   "listing_id": "at-797953987",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "Long Range",
+   "price": 35121,
+   "miles": 69000,
+   "distance_mi": 7,
    "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820347264036"
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797953987"
   },
   {
-   "listing_id": "ebay-820285049638",
-   "source": "eBay",
+   "listing_id": "at-797958455",
+   "source": "Autotrader",
    "year": 2023,
-   "trim": "Unconfirmed",
-   "price": null,
-   "miles": null,
-   "distance_mi": null,
+   "trim": "RWD",
+   "price": 29410,
+   "miles": 29000,
+   "distance_mi": 7,
    "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820285049638"
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797958455"
   },
   {
    "listing_id": "ebay-920193359231",
@@ -5924,24 +4532,12 @@
    "url": "https://www.ebay.com/itm/920196149545"
   },
   {
-   "listing_id": "ebay-920210580020",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 21950,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920210580020"
-  },
-  {
    "listing_id": "ebay-900149551514",
    "source": "eBay",
    "year": 2022,
-   "trim": "RWD",
+   "trim": "Long Range",
    "price": 16900,
-   "miles": 91386,
+   "miles": 116155,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
@@ -5960,12 +4556,24 @@
    "url": "https://www.ebay.com/itm/168856269178"
   },
   {
+   "listing_id": "ebay-920210580020",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 21950,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/920210580020"
+  },
+  {
    "listing_id": "ebay-227640669859",
    "source": "eBay",
-   "year": 2024,
+   "year": 2023,
    "trim": "Long Range",
    "price": 37800,
-   "miles": 15242,
+   "miles": 23950,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
@@ -5984,18 +4592,6 @@
    "url": "https://www.ebay.com/itm/920210602504"
   },
   {
-   "listing_id": "ebay-407414267910",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": 16499,
-   "miles": 129082,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/407414267910"
-  },
-  {
    "listing_id": "ebay-920193396144",
    "source": "eBay",
    "year": 2022,
@@ -6006,42 +4602,6 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/920193396144"
-  },
-  {
-   "listing_id": "ebay-860208780874",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29030,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/860208780874"
-  },
-  {
-   "listing_id": "ebay-287779907089",
-   "source": "eBay",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 34210,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/287779907089"
-  },
-  {
-   "listing_id": "ebay-137959348062",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 23000,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/137959348062"
   },
   {
    "listing_id": "ebay-327493205908",
@@ -6056,16 +4616,28 @@
    "url": "https://www.ebay.com/itm/327493205908"
   },
   {
-   "listing_id": "ebay-327490027308",
+   "listing_id": "ebay-137959348062",
    "source": "eBay",
    "year": 2023,
    "trim": "RWD",
-   "price": 24495,
+   "price": 23000,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/327490027308"
+   "url": "https://www.ebay.com/itm/137959348062"
+  },
+  {
+   "listing_id": "ebay-287779907089",
+   "source": "eBay",
+   "year": 2024,
+   "trim": "RWD",
+   "price": 20100,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/287779907089"
   },
   {
    "listing_id": "ebay-920219018695",
@@ -6080,16 +4652,16 @@
    "url": "https://www.ebay.com/itm/920219018695"
   },
   {
-   "listing_id": "ebay-267864655434",
+   "listing_id": "ebay-327490027308",
    "source": "eBay",
    "year": 2023,
    "trim": "RWD",
-   "price": 28650,
+   "price": 24495,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/267864655434"
+   "url": "https://www.ebay.com/itm/327490027308"
   },
   {
    "listing_id": "ebay-327494224104",
@@ -6116,18 +4688,6 @@
    "url": "https://www.ebay.com/itm/128187241614"
   },
   {
-   "listing_id": "ebay-257885686400",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30831,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/257885686400"
-  },
-  {
    "listing_id": "ebay-327494592186",
    "source": "eBay",
    "year": 2024,
@@ -6138,6 +4698,42 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/327494592186"
+  },
+  {
+   "listing_id": "ebay-860208780874",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29030,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/860208780874"
+  },
+  {
+   "listing_id": "ebay-267864655434",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28650,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/267864655434"
+  },
+  {
+   "listing_id": "ebay-257885686400",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 30831,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/257885686400"
   },
   {
    "listing_id": "ebay-407403918147",
@@ -6488,28 +5084,16 @@
    "url": "https://www.facebook.com/marketplace/item/4171089213026021/"
   },
   {
-   "listing_id": "fb-1696444652025394",
+   "listing_id": "fb-925447800655569",
    "source": "Facebook",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 19900,
-   "miles": 39000,
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 22950,
+   "miles": 41500,
    "distance_mi": null,
-   "location": "Covina, CA",
+   "location": "Downey, CA",
    "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1696444652025394/"
-  },
-  {
-   "listing_id": "fb-1487973746574059",
-   "source": "Facebook",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 25000,
-   "miles": 17018,
-   "distance_mi": null,
-   "location": "Carson, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1487973746574059/"
+   "url": "https://www.facebook.com/marketplace/item/925447800655569/"
   },
   {
    "listing_id": "fb-2086712618648799",
@@ -6524,40 +5108,64 @@
    "url": "https://www.facebook.com/marketplace/item/2086712618648799/"
   },
   {
-   "listing_id": "fb-1492123269774721",
+   "listing_id": "fb-1696444652025394",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 19900,
+   "miles": 39000,
+   "distance_mi": null,
+   "location": "Covina, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1696444652025394/"
+  },
+  {
+   "listing_id": "fb-1847552406492328",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "Long Range",
+   "price": 23500,
+   "miles": 87819,
+   "distance_mi": null,
+   "location": "Norwalk, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1847552406492328/"
+  },
+  {
+   "listing_id": "fb-3028580644145809",
+   "source": "Facebook",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 15900,
+   "miles": 57300,
+   "distance_mi": null,
+   "location": "Fullerton, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/3028580644145809/"
+  },
+  {
+   "listing_id": "fb-1985020655577547",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 17495,
+   "miles": 106905,
+   "distance_mi": null,
+   "location": "Van Nuys, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1985020655577547/"
+  },
+  {
+   "listing_id": "fb-1727240612342413",
    "source": "Facebook",
    "year": 2022,
    "trim": "RWD",
-   "price": 28300,
-   "miles": 22000,
+   "price": 17500,
+   "miles": 31963,
    "distance_mi": null,
-   "location": "Los Angeles, CA",
+   "location": "Pacoima, CA",
    "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1492123269774721/"
-  },
-  {
-   "listing_id": "fb-1056602974088674",
-   "source": "Facebook",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": 12900,
-   "miles": 30000,
-   "distance_mi": null,
-   "location": "Montebello, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1056602974088674/"
-  },
-  {
-   "listing_id": "fb-2046536356236984",
-   "source": "Facebook",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": null,
-   "miles": 80000,
-   "distance_mi": null,
-   "location": "Los Angeles, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/2046536356236984/"
+   "url": "https://www.facebook.com/marketplace/item/1727240612342413/"
   },
   {
    "listing_id": "fb-1643624169613488",
@@ -6570,6 +5178,18 @@
    "location": "Los Angeles, CA",
    "battery_ok": null,
    "url": "https://www.facebook.com/marketplace/item/1643624169613488/"
+  },
+  {
+   "listing_id": "fb-2046536356236984",
+   "source": "Facebook",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": null,
+   "miles": 80000,
+   "distance_mi": null,
+   "location": "Los Angeles, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/2046536356236984/"
   },
   {
    "listing_id": "fb-1459033555723971",
@@ -6596,16 +5216,16 @@
    "url": "https://www.facebook.com/marketplace/item/1607647523881181/"
   },
   {
-   "listing_id": "fb-1105186252552595",
-   "source": "Facebook",
-   "year": 2022,
+   "listing_id": "cg-457857478",
+   "source": "CarGurus",
+   "year": 2023,
    "trim": "RWD",
-   "price": 29500,
-   "miles": 13844,
-   "distance_mi": null,
-   "location": "Simi Valley, CA",
+   "price": 21113,
+   "miles": 91011,
+   "distance_mi": 11,
+   "location": "Anaheim, CA",
    "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1105186252552595/"
+   "url": "https://www.cargurus.com/details/457857478"
   },
   {
    "listing_id": "cg-460404307",
@@ -6632,18 +5252,6 @@
    "url": "https://www.cargurus.com/details/461526862"
   },
   {
-   "listing_id": "cg-461603685",
-   "source": "CarGurus",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": 27012,
-   "miles": 56358,
-   "distance_mi": 46,
-   "location": "Valencia, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/461603685"
-  },
-  {
    "listing_id": "cg-461765342",
    "source": "CarGurus",
    "year": 2023,
@@ -6654,18 +5262,6 @@
    "location": "Costa Mesa, CA",
    "battery_ok": null,
    "url": "https://www.cargurus.com/details/461765342"
-  },
-  {
-   "listing_id": "cg-461933284",
-   "source": "CarGurus",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29412,
-   "miles": 20765,
-   "distance_mi": 18,
-   "location": "Costa Mesa, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/461933284"
   },
   {
    "listing_id": "cg-461933286",
@@ -6704,28 +5300,52 @@
    "url": "https://www.cargurus.com/details/462491127"
   },
   {
-   "listing_id": "cg-462612209",
-   "source": "CarGurus",
-   "year": 2022,
-   "trim": "RWD",
-   "price": 25765,
-   "miles": 49771,
-   "distance_mi": 56,
-   "location": "Victorville, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/462612209"
-  },
-  {
-   "listing_id": "cg-463855286",
+   "listing_id": "cg-462603215",
    "source": "CarGurus",
    "year": 2023,
    "trim": "RWD",
-   "price": 26496,
-   "miles": 45404,
-   "distance_mi": 15,
-   "location": "Carson, CA",
+   "price": 29698,
+   "miles": 13312,
+   "distance_mi": 41,
+   "location": "Riverside, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/463855286"
+   "url": "https://www.cargurus.com/details/462603215"
+  },
+  {
+   "listing_id": "cg-462854770",
+   "source": "CarGurus",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 28119,
+   "miles": 53803,
+   "distance_mi": 56,
+   "location": "Victorville, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/462854770"
+  },
+  {
+   "listing_id": "cg-463053865",
+   "source": "CarGurus",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 32147,
+   "miles": 16509,
+   "distance_mi": null,
+   "location": "Buena Park, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/463053865"
+  },
+  {
+   "listing_id": "cg-463943959",
+   "source": "CarGurus",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26784,
+   "miles": 29975,
+   "distance_mi": 26,
+   "location": "Norco, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/463943959"
   },
   {
    "listing_id": "cg-463981779",
@@ -6752,6 +5372,18 @@
    "url": "https://www.cargurus.com/details/464132938"
   },
   {
+   "listing_id": "cg-464285188",
+   "source": "CarGurus",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26447,
+   "miles": 49197,
+   "distance_mi": 15,
+   "location": "Carson, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/464285188"
+  },
+  {
    "listing_id": "cg-464645112",
    "source": "CarGurus",
    "year": 2022,
@@ -6762,30 +5394,6 @@
    "location": "Lomita, CA",
    "battery_ok": null,
    "url": "https://www.cargurus.com/details/464645112"
-  },
-  {
-   "listing_id": "cg-464780315",
-   "source": "CarGurus",
-   "year": 2022,
-   "trim": "RWD",
-   "price": 25311,
-   "miles": 67374,
-   "distance_mi": 55,
-   "location": "Victorville, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/464780315"
-  },
-  {
-   "listing_id": "cg-465015962",
-   "source": "CarGurus",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 30612,
-   "miles": 23033,
-   "distance_mi": 18,
-   "location": "Costa Mesa, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/465015962"
   },
   {
    "listing_id": "cg-465071570",
@@ -6800,30 +5408,6 @@
    "url": "https://www.cargurus.com/details/465071570"
   },
   {
-   "listing_id": "cg-465559069",
-   "source": "CarGurus",
-   "year": 2024,
-   "trim": "Unconfirmed",
-   "price": 36147,
-   "miles": 25137,
-   "distance_mi": null,
-   "location": "Buena Park, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/465559069"
-  },
-  {
-   "listing_id": "cg-465697014",
-   "source": "CarGurus",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 34039,
-   "miles": 47563,
-   "distance_mi": 16,
-   "location": "Glendora, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/465697014"
-  },
-  {
    "listing_id": "cg-465955102",
    "source": "CarGurus",
    "year": 2022,
@@ -6834,7 +5418,31 @@
    "location": "Glendora, CA",
    "battery_ok": null,
    "url": "https://www.cargurus.com/details/465955102"
+  },
+  {
+   "listing_id": "cg-465971071",
+   "source": "CarGurus",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29084,
+   "miles": 22695,
+   "distance_mi": 9,
+   "location": "La Puente, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/465971071"
+  },
+  {
+   "listing_id": "cg-466040020",
+   "source": "CarGurus",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 29585,
+   "miles": 42835,
+   "distance_mi": 99,
+   "location": "El Cajon, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/466040020"
   }
  ],
- "finished_at": "2026-12-06T14:23:38+00:00"
+ "finished_at": "2026-12-07T01:20:48+00:00"
 }

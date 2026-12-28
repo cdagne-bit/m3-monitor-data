@@ -1,13 +1,13 @@
 {
- "scanned_at": "2026-12-27T14:16:56+00:00",
+ "scanned_at": "2026-12-28T01:19:56+00:00",
  "sources": {
   "Tesla": {
    "status": "ok",
-   "count": 26
+   "count": 28
   },
   "Autotrader": {
    "status": "ok",
-   "count": 272
+   "count": 360
   },
   "eBay": {
    "status": "ok",
@@ -19,7 +19,7 @@
   },
   "Facebook": {
    "status": "ok",
-   "count": 13
+   "count": 15
   },
   "Cars.com": {
    "status": "failed",
@@ -27,7 +27,7 @@
   },
   "CarGurus": {
    "status": "ok",
-   "count": 20
+   "count": 21
   }
  },
  "rows": [
@@ -42,18 +42,6 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF614727"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA6PF691374",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 25600,
-   "miles": 43706,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF691374"
   },
   {
    "listing_id": "tesla-5YJ3E1EA4PF693804",
@@ -92,52 +80,40 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF694860"
   },
   {
-   "listing_id": "tesla-5YJ3E1EB5NF138821",
+   "listing_id": "tesla-5YJ3E1EB1NF270877",
    "source": "Tesla",
    "year": 2022,
    "trim": "Long Range",
-   "price": 27000,
-   "miles": 94450,
+   "price": 26500,
+   "miles": 88653,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB5NF138821"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EB1NF270877"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA8PF698925",
+   "listing_id": "tesla-5YJ3E1EA8PF702150",
    "source": "Tesla",
    "year": 2023,
    "trim": "RWD",
-   "price": 27100,
-   "miles": 37962,
+   "price": 26500,
+   "miles": 40586,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF698925"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF702150"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA0PF699633",
+   "listing_id": "tesla-5YJ3E1EA2PF700040",
    "source": "Tesla",
    "year": 2023,
    "trim": "RWD",
-   "price": 27200,
-   "miles": 31312,
+   "price": 26500,
+   "miles": 44728,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF699633"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA1PF704998",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27200,
-   "miles": 43235,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF704998"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF700040"
   },
   {
    "listing_id": "tesla-5YJ3E1EA9PF697010",
@@ -150,6 +126,18 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA9PF697010"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA1PF704998",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27200,
+   "miles": 43235,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF704998"
   },
   {
    "listing_id": "tesla-5YJ3E1EA4PF691650",
@@ -186,18 +174,6 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EB1NF278249"
-  },
-  {
-   "listing_id": "tesla-5YJ3E1EA4PF691812",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27300,
-   "miles": 18242,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF691812"
   },
   {
    "listing_id": "tesla-5YJ3E1EA7PF556050",
@@ -260,18 +236,6 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF684960"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA2PF701818",
-   "source": "Tesla",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 27500,
-   "miles": 26466,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF701818"
-  },
-  {
    "listing_id": "tesla-5YJ3E1EA4PF701819",
    "source": "Tesla",
    "year": 2023,
@@ -282,6 +246,18 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA4PF701819"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA2PF701818",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27500,
+   "miles": 26466,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA2PF701818"
   },
   {
    "listing_id": "tesla-5YJ3E1EA1PF715399",
@@ -308,16 +284,16 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF517779"
   },
   {
-   "listing_id": "tesla-5YJ3E1EB2NF175583",
+   "listing_id": "tesla-5YJ3E1EA5PF700145",
    "source": "Tesla",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": 27600,
-   "miles": 47643,
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27800,
+   "miles": 30738,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EB2NF175583"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF700145"
   },
   {
    "listing_id": "tesla-5YJ3E1EA0PF708475",
@@ -332,16 +308,292 @@
    "url": "https://www.tesla.com/m3/order/5YJ3E1EA0PF708475"
   },
   {
-   "listing_id": "tesla-5YJ3E1EA5PF700145",
+   "listing_id": "tesla-5YJ3E1EA6PF698986",
    "source": "Tesla",
    "year": 2023,
    "trim": "RWD",
    "price": 27800,
-   "miles": 30738,
+   "miles": 41710,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.tesla.com/m3/order/5YJ3E1EA5PF700145"
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF698986"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA7PF704830",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27900,
+   "miles": 46798,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA7PF704830"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA6PF700302",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27900,
+   "miles": 37135,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA6PF700302"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA1PF691508",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27900,
+   "miles": 30645,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA1PF691508"
+  },
+  {
+   "listing_id": "tesla-5YJ3E1EA8PF694194",
+   "source": "Tesla",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27900,
+   "miles": 17611,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.tesla.com/m3/order/5YJ3E1EA8PF694194"
+  },
+  {
+   "listing_id": "at-790810963",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28999,
+   "miles": 20000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/790810963"
+  },
+  {
+   "listing_id": "at-790967700",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23999,
+   "miles": 70000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/790967700"
+  },
+  {
+   "listing_id": "at-790967724",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23999,
+   "miles": 54000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/790967724"
+  },
+  {
+   "listing_id": "at-791084671",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 25999,
+   "miles": 35000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/791084671"
+  },
+  {
+   "listing_id": "at-791413299",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 30000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/791413299"
+  },
+  {
+   "listing_id": "at-791413316",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28999,
+   "miles": 15000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/791413316"
+  },
+  {
+   "listing_id": "at-791778620",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24785,
+   "miles": 69000,
+   "distance_mi": 19,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/791778620"
+  },
+  {
+   "listing_id": "at-792123048",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 20999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792123048"
+  },
+  {
+   "listing_id": "at-792123052",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 24999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792123052"
+  },
+  {
+   "listing_id": "at-792126810",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26999,
+   "miles": 41000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792126810"
+  },
+  {
+   "listing_id": "at-792399102",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 28000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792399102"
+  },
+  {
+   "listing_id": "at-792399104",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 34000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792399104"
+  },
+  {
+   "listing_id": "at-792428992",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23135,
+   "miles": 72000,
+   "distance_mi": 19,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792428992"
+  },
+  {
+   "listing_id": "at-792486100",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "RWD",
+   "price": 34999,
+   "miles": 12000,
+   "distance_mi": 37,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792486100"
+  },
+  {
+   "listing_id": "at-792666054",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 25284,
+   "miles": 66000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792666054"
+  },
+  {
+   "listing_id": "at-792670456",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 25999,
+   "miles": 44000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792670456"
+  },
+  {
+   "listing_id": "at-792706720",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 24999,
+   "miles": 77000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792706720"
+  },
+  {
+   "listing_id": "at-792706765",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 18999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792706765"
+  },
+  {
+   "listing_id": "at-792716481",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26599,
+   "miles": 44000,
+   "distance_mi": 19,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/792716481"
   },
   {
    "listing_id": "at-792732774",
@@ -356,6 +608,54 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/792732774"
   },
   {
+   "listing_id": "at-793232623",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24984,
+   "miles": 67000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793232623"
+  },
+  {
+   "listing_id": "at-793323353",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24999,
+   "miles": 45000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793323353"
+  },
+  {
+   "listing_id": "at-793358954",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 25000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793358954"
+  },
+  {
+   "listing_id": "at-793508618",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 22621,
+   "miles": null,
+   "distance_mi": 5,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793508618"
+  },
+  {
    "listing_id": "at-793625248",
    "source": "Autotrader",
    "year": 2023,
@@ -366,6 +666,66 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/793625248"
+  },
+  {
+   "listing_id": "at-793707969",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28662,
+   "miles": 22000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793707969"
+  },
+  {
+   "listing_id": "at-793716099",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27221,
+   "miles": 43000,
+   "distance_mi": 28,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793716099"
+  },
+  {
+   "listing_id": "at-793821270",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28069,
+   "miles": 43000,
+   "distance_mi": 46,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793821270"
+  },
+  {
+   "listing_id": "at-793862622",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28962,
+   "miles": 20000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793862622"
+  },
+  {
+   "listing_id": "at-793880793",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 30000,
+   "distance_mi": 0,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/793880793"
   },
   {
    "listing_id": "at-794022087",
@@ -380,6 +740,138 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/794022087"
   },
   {
+   "listing_id": "at-794037513",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 19695,
+   "miles": 151000,
+   "distance_mi": 13,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794037513"
+  },
+  {
+   "listing_id": "at-794106461",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23384,
+   "miles": 66000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794106461"
+  },
+  {
+   "listing_id": "at-794137122",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24999,
+   "miles": 30000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137122"
+  },
+  {
+   "listing_id": "at-794137127",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 24999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137127"
+  },
+  {
+   "listing_id": "at-794137128",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 18999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137128"
+  },
+  {
+   "listing_id": "at-794137130",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24999,
+   "miles": 41000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137130"
+  },
+  {
+   "listing_id": "at-794137464",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 20999,
+   "miles": 73000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137464"
+  },
+  {
+   "listing_id": "at-794137466",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23999,
+   "miles": 42000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794137466"
+  },
+  {
+   "listing_id": "at-794315685",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 24536,
+   "miles": 84000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794315685"
+  },
+  {
+   "listing_id": "at-794323357",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26846,
+   "miles": 46000,
+   "distance_mi": 69,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794323357"
+  },
+  {
+   "listing_id": "at-794327987",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26450,
+   "miles": 38000,
+   "distance_mi": 10,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794327987"
+  },
+  {
    "listing_id": "at-794425557",
    "source": "Autotrader",
    "year": 2023,
@@ -390,6 +882,294 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/794425557"
+  },
+  {
+   "listing_id": "at-794427569",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24984,
+   "miles": 55000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794427569"
+  },
+  {
+   "listing_id": "at-794482684",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27662,
+   "miles": 35000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794482684"
+  },
+  {
+   "listing_id": "at-794521763",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28999,
+   "miles": 27000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794521763"
+  },
+  {
+   "listing_id": "at-794541549",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 22999,
+   "miles": 80000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794541549"
+  },
+  {
+   "listing_id": "at-794541553",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 22999,
+   "miles": 88000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794541553"
+  },
+  {
+   "listing_id": "at-794541554",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 17999,
+   "miles": 143000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794541554"
+  },
+  {
+   "listing_id": "at-794541555",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28999,
+   "miles": 23000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794541555"
+  },
+  {
+   "listing_id": "at-794563000",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26121,
+   "miles": 27000,
+   "distance_mi": 5,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794563000"
+  },
+  {
+   "listing_id": "at-794586280",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 25367,
+   "miles": null,
+   "distance_mi": 56,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794586280"
+  },
+  {
+   "listing_id": "at-794604526",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24813,
+   "miles": 46000,
+   "distance_mi": 30,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794604526"
+  },
+  {
+   "listing_id": "at-794613434",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 23401,
+   "miles": null,
+   "distance_mi": 56,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794613434"
+  },
+  {
+   "listing_id": "at-794625102",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 24072,
+   "miles": 68000,
+   "distance_mi": 94,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794625102"
+  },
+  {
+   "listing_id": "at-794627196",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26299,
+   "miles": 47000,
+   "distance_mi": 19,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794627196"
+  },
+  {
+   "listing_id": "at-794633241",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "Long Range",
+   "price": 36566,
+   "miles": 32000,
+   "distance_mi": 91,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794633241"
+  },
+  {
+   "listing_id": "at-794704804",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27621,
+   "miles": 27000,
+   "distance_mi": 5,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794704804"
+  },
+  {
+   "listing_id": "at-794899478",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "Long Range",
+   "price": 39250,
+   "miles": 22000,
+   "distance_mi": 0,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794899478"
+  },
+  {
+   "listing_id": "at-794899479",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27990,
+   "miles": 40000,
+   "distance_mi": 0,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794899479"
+  },
+  {
+   "listing_id": "at-794936384",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "Long Range",
+   "price": 27109,
+   "miles": 85000,
+   "distance_mi": 20,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/794936384"
+  },
+  {
+   "listing_id": "at-795040552",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27375,
+   "miles": 34000,
+   "distance_mi": 28,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795040552"
+  },
+  {
+   "listing_id": "at-795081715",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 23999,
+   "miles": 96000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795081715"
+  },
+  {
+   "listing_id": "at-795081716",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 22999,
+   "miles": 114000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795081716"
+  },
+  {
+   "listing_id": "at-795082215",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 24999,
+   "miles": 51000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795082215"
+  },
+  {
+   "listing_id": "at-795153687",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28937,
+   "miles": 41000,
+   "distance_mi": 100,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795153687"
+  },
+  {
+   "listing_id": "at-795166709",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26972,
+   "miles": 47000,
+   "distance_mi": 77,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795166709"
   },
   {
    "listing_id": "at-795189799",
@@ -404,6 +1184,102 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/795189799"
   },
   {
+   "listing_id": "at-795311227",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 21920,
+   "miles": 109000,
+   "distance_mi": 10,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795311227"
+  },
+  {
+   "listing_id": "at-795311472",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23950,
+   "miles": 70000,
+   "distance_mi": 10,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795311472"
+  },
+  {
+   "listing_id": "at-795352403",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28499,
+   "miles": 24000,
+   "distance_mi": 27,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795352403"
+  },
+  {
+   "listing_id": "at-795368080",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "Unconfirmed",
+   "price": 28999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795368080"
+  },
+  {
+   "listing_id": "at-795369289",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "RWD",
+   "price": 36162,
+   "miles": 22000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795369289"
+  },
+  {
+   "listing_id": "at-795397889",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 27974,
+   "miles": null,
+   "distance_mi": 55,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795397889"
+  },
+  {
+   "listing_id": "at-795411179",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24988,
+   "miles": 62000,
+   "distance_mi": 27,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795411179"
+  },
+  {
+   "listing_id": "at-795431969",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23679,
+   "miles": 81000,
+   "distance_mi": 17,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795431969"
+  },
+  {
    "listing_id": "at-795549510",
    "source": "Autotrader",
    "year": 2023,
@@ -414,6 +1290,138 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/795549510"
+  },
+  {
+   "listing_id": "at-795639848",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28420,
+   "miles": 29000,
+   "distance_mi": 10,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795639848"
+  },
+  {
+   "listing_id": "at-795663664",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28662,
+   "miles": 29000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795663664"
+  },
+  {
+   "listing_id": "at-795686112",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 23992,
+   "miles": null,
+   "distance_mi": 99,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795686112"
+  },
+  {
+   "listing_id": "at-795686114",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 24892,
+   "miles": null,
+   "distance_mi": 99,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795686114"
+  },
+  {
+   "listing_id": "at-795727725",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 22857,
+   "miles": 98000,
+   "distance_mi": 37,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795727725"
+  },
+  {
+   "listing_id": "at-795743770",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 27999,
+   "miles": 32000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795743770"
+  },
+  {
+   "listing_id": "at-795750331",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29892,
+   "miles": 17000,
+   "distance_mi": 99,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795750331"
+  },
+  {
+   "listing_id": "at-795832559",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24477,
+   "miles": 71000,
+   "distance_mi": 17,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795832559"
+  },
+  {
+   "listing_id": "at-795895307",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28462,
+   "miles": 33000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795895307"
+  },
+  {
+   "listing_id": "at-795931381",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28462,
+   "miles": 34000,
+   "distance_mi": 18,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795931381"
+  },
+  {
+   "listing_id": "at-795938110",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 22999,
+   "miles": 71000,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795938110"
   },
   {
    "listing_id": "at-795938111",
@@ -428,6 +1436,30 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/795938111"
   },
   {
+   "listing_id": "at-795938112",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Unconfirmed",
+   "price": 21999,
+   "miles": null,
+   "distance_mi": 34,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/795938112"
+  },
+  {
+   "listing_id": "at-796097477",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "Long Range",
+   "price": 28900,
+   "miles": 63000,
+   "distance_mi": 35,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/796097477"
+  },
+  {
    "listing_id": "at-796132348",
    "source": "Autotrader",
    "year": 2022,
@@ -438,6 +1470,18 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/796132348"
+  },
+  {
+   "listing_id": "at-796146186",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 28950,
+   "miles": 25000,
+   "distance_mi": 35,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/796146186"
   },
   {
    "listing_id": "at-796196350",
@@ -452,6 +1496,30 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/796196350"
   },
   {
+   "listing_id": "at-796196351",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29950,
+   "miles": 29000,
+   "distance_mi": 27,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/796196351"
+  },
+  {
+   "listing_id": "at-796197242",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 22650,
+   "miles": 89000,
+   "distance_mi": 10,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/796197242"
+  },
+  {
    "listing_id": "at-796204637",
    "source": "Autotrader",
    "year": 2023,
@@ -462,6 +1530,18 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/796204637"
+  },
+  {
+   "listing_id": "at-796207563",
+   "source": "Autotrader",
+   "year": 2023,
+   "trim": "Long Range",
+   "price": 29584,
+   "miles": 58000,
+   "distance_mi": 21,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/796207563"
   },
   {
    "listing_id": "at-796263860",
@@ -1404,7 +2484,7 @@
    "source": "Autotrader",
    "year": 2023,
    "trim": "RWD",
-   "price": 28783,
+   "price": 28110,
    "miles": 28000,
    "distance_mi": 18,
    "location": "",
@@ -1532,6 +2612,18 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/797808136"
   },
   {
+   "listing_id": "at-797834269",
+   "source": "Autotrader",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 29585,
+   "miles": 42000,
+   "distance_mi": 99,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797834269"
+  },
+  {
    "listing_id": "at-797863516",
    "source": "Autotrader",
    "year": 2023,
@@ -1590,30 +2682,6 @@
    "location": "",
    "battery_ok": false,
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/797896782"
-  },
-  {
-   "listing_id": "at-797904328",
-   "source": "Autotrader",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 36980,
-   "miles": 20000,
-   "distance_mi": 8,
-   "location": "",
-   "battery_ok": false,
-   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797904328"
-  },
-  {
-   "listing_id": "at-797913030",
-   "source": "Autotrader",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 24716,
-   "miles": 73000,
-   "distance_mi": 4,
-   "location": "",
-   "battery_ok": false,
-   "url": "https://www.autotrader.com/cars-for-sale/vehicle/797913030"
   },
   {
    "listing_id": "at-797915799",
@@ -2096,6 +3164,18 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/798360356"
   },
   {
+   "listing_id": "at-798387684",
+   "source": "Autotrader",
+   "year": 2024,
+   "trim": "RWD",
+   "price": 32999,
+   "miles": 50000,
+   "distance_mi": 31,
+   "location": "",
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/798387684"
+  },
+  {
    "listing_id": "at-798407119",
    "source": "Autotrader",
    "year": 2022,
@@ -2180,18 +3260,6 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/798449442"
   },
   {
-   "listing_id": "at-798458615",
-   "source": "Autotrader",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 29122,
-   "miles": 95000,
-   "distance_mi": 57,
-   "location": "",
-   "battery_ok": false,
-   "url": "https://www.autotrader.com/cars-for-sale/vehicle/798458615"
-  },
-  {
    "listing_id": "at-798462898",
    "source": "Autotrader",
    "year": 2022,
@@ -2244,7 +3312,7 @@
    "source": "Autotrader",
    "year": 2024,
    "trim": "RWD",
-   "price": 33699,
+   "price": 33625,
    "miles": 50000,
    "distance_mi": 30,
    "location": "",
@@ -3108,7 +4176,7 @@
    "source": "Autotrader",
    "year": 2022,
    "trim": "Unconfirmed",
-   "price": 26283,
+   "price": 25978,
    "miles": null,
    "distance_mi": 21,
    "location": "",
@@ -3312,7 +4380,7 @@
    "source": "Autotrader",
    "year": 2023,
    "trim": "RWD",
-   "price": 31063,
+   "price": 29013,
    "miles": 15000,
    "distance_mi": 40,
    "location": "",
@@ -3528,7 +4596,7 @@
    "source": "Autotrader",
    "year": 2022,
    "trim": "Unconfirmed",
-   "price": 25022,
+   "price": 23412,
    "miles": null,
    "distance_mi": 26,
    "location": "",
@@ -3552,7 +4620,7 @@
    "source": "Autotrader",
    "year": 2023,
    "trim": "RWD",
-   "price": null,
+   "price": 25270,
    "miles": 45000,
    "distance_mi": 10,
    "location": "",
@@ -3576,7 +4644,7 @@
    "source": "Autotrader",
    "year": 2023,
    "trim": "RWD",
-   "price": null,
+   "price": 28439,
    "miles": 29000,
    "distance_mi": 9,
    "location": "",
@@ -3608,16 +4676,16 @@
    "url": "https://www.autotrader.com/cars-for-sale/vehicle/799530108"
   },
   {
-   "listing_id": "ebay-900193516588",
-   "source": "eBay",
+   "listing_id": "at-799540388",
+   "source": "Autotrader",
    "year": 2023,
    "trim": "RWD",
-   "price": 29500,
-   "miles": null,
-   "distance_mi": null,
+   "price": 28979,
+   "miles": 34000,
+   "distance_mi": 21,
    "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/900193516588"
+   "battery_ok": false,
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/799540388"
   },
   {
    "listing_id": "ebay-920280929266",
@@ -3644,18 +4712,6 @@
    "url": "https://www.ebay.com/itm/920290017270"
   },
   {
-   "listing_id": "ebay-287818776482",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "RWD",
-   "price": null,
-   "miles": null,
-   "distance_mi": null,
-   "location": "(auction)",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/287818776482"
-  },
-  {
    "listing_id": "ebay-920287886709",
    "source": "eBay",
    "year": 2023,
@@ -3668,16 +4724,40 @@
    "url": "https://www.ebay.com/itm/920287886709"
   },
   {
-   "listing_id": "ebay-920267801810",
+   "listing_id": "ebay-287818776482",
    "source": "eBay",
    "year": 2022,
    "trim": "RWD",
-   "price": 13450,
+   "price": 10099,
+   "miles": null,
+   "distance_mi": null,
+   "location": "(auction)",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/287818776482"
+  },
+  {
+   "listing_id": "ebay-920298826803",
+   "source": "eBay",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 13399,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920267801810"
+   "url": "https://www.ebay.com/itm/920298826803"
+  },
+  {
+   "listing_id": "ebay-407460127862",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 20999,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/407460127862"
   },
   {
    "listing_id": "ebay-920287068475",
@@ -3692,16 +4772,88 @@
    "url": "https://www.ebay.com/itm/920287068475"
   },
   {
-   "listing_id": "ebay-920277164846",
+   "listing_id": "ebay-407460093595",
    "source": "eBay",
-   "year": 2022,
+   "year": 2023,
+   "trim": "Long Range",
+   "price": 23499,
+   "miles": 39197,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/407460093595"
+  },
+  {
+   "listing_id": "ebay-920286949573",
+   "source": "eBay",
+   "year": 2023,
    "trim": "RWD",
-   "price": 13399,
+   "price": 14950,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920277164846"
+   "url": "https://www.ebay.com/itm/920286949573"
+  },
+  {
+   "listing_id": "ebay-920283304664",
+   "source": "eBay",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 17450,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/920283304664"
+  },
+  {
+   "listing_id": "ebay-920290623000",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 17950,
+   "miles": 30000,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/920290623000"
+  },
+  {
+   "listing_id": "ebay-287817202317",
+   "source": "eBay",
+   "year": 2024,
+   "trim": "Long Range",
+   "price": 39323,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/287817202317"
+  },
+  {
+   "listing_id": "ebay-327528338497",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 26995,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/327528338497"
+  },
+  {
+   "listing_id": "ebay-407458390723",
+   "source": "eBay",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 19999,
+   "miles": 84625,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/407458390723"
   },
   {
    "listing_id": "ebay-327525451144",
@@ -3728,66 +4880,6 @@
    "url": "https://www.ebay.com/itm/147730951137"
   },
   {
-   "listing_id": "ebay-920283304664",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "RWD",
-   "price": 17450,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920283304664"
-  },
-  {
-   "listing_id": "ebay-920286949573",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 14950,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920286949573"
-  },
-  {
-   "listing_id": "ebay-287817202317",
-   "source": "eBay",
-   "year": 2024,
-   "trim": "Long Range",
-   "price": 39323,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/287817202317"
-  },
-  {
-   "listing_id": "ebay-407459185061",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": 21499,
-   "miles": 39197,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/407459185061"
-  },
-  {
-   "listing_id": "ebay-920290623000",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 17950,
-   "miles": 30000,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920290623000"
-  },
-  {
    "listing_id": "ebay-920292906743",
    "source": "eBay",
    "year": 2022,
@@ -3800,16 +4892,16 @@
    "url": "https://www.ebay.com/itm/920292906743"
   },
   {
-   "listing_id": "ebay-327528338497",
+   "listing_id": "ebay-920289851338",
    "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 26995,
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 25350,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/327528338497"
+   "url": "https://www.ebay.com/itm/920289851338"
   },
   {
    "listing_id": "ebay-920274238398",
@@ -3822,6 +4914,30 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/920274238398"
+  },
+  {
+   "listing_id": "ebay-900193516588",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 29500,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/900193516588"
+  },
+  {
+   "listing_id": "ebay-287816069398",
+   "source": "eBay",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 31995,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/287816069398"
   },
   {
    "listing_id": "ebay-267878560130",
@@ -3848,40 +4964,28 @@
    "url": "https://www.ebay.com/itm/407459172494"
   },
   {
-   "listing_id": "ebay-287816069398",
+   "listing_id": "ebay-407457308377",
    "source": "eBay",
    "year": 2023,
    "trim": "RWD",
-   "price": 31995,
+   "price": 29999,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/287816069398"
+   "url": "https://www.ebay.com/itm/407457308377"
   },
   {
-   "listing_id": "ebay-407450798425",
+   "listing_id": "ebay-257918696549",
    "source": "eBay",
    "year": 2023,
    "trim": "RWD",
-   "price": 20999,
+   "price": 28350,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/407450798425"
-  },
-  {
-   "listing_id": "ebay-920289851338",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "Long Range",
-   "price": 25350,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/920289851338"
+   "url": "https://www.ebay.com/itm/257918696549"
   },
   {
    "listing_id": "ebay-267880010600",
@@ -3894,18 +4998,6 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/267880010600"
-  },
-  {
-   "listing_id": "ebay-820531615807",
-   "source": "eBay",
-   "year": 2022,
-   "trim": "RWD",
-   "price": 24991,
-   "miles": 69,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820531615807"
   },
   {
    "listing_id": "ebay-237272235272",
@@ -3932,40 +5024,16 @@
    "url": "https://www.ebay.com/itm/820527930269"
   },
   {
-   "listing_id": "ebay-257918696549",
+   "listing_id": "ebay-820533211257",
    "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 28350,
+   "year": 2024,
+   "trim": "Long Range",
+   "price": 37950,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/257918696549"
-  },
-  {
-   "listing_id": "ebay-257916676958",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29831,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/257916676958"
-  },
-  {
-   "listing_id": "ebay-407457308377",
-   "source": "eBay",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29999,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/407457308377"
+   "url": "https://www.ebay.com/itm/820533211257"
   },
   {
    "listing_id": "ebay-820518220347",
@@ -3980,16 +5048,28 @@
    "url": "https://www.ebay.com/itm/820518220347"
   },
   {
-   "listing_id": "ebay-327523683010",
+   "listing_id": "ebay-257916676958",
    "source": "eBay",
-   "year": 2024,
+   "year": 2023,
    "trim": "RWD",
-   "price": 35340,
+   "price": 29831,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/327523683010"
+   "url": "https://www.ebay.com/itm/257916676958"
+  },
+  {
+   "listing_id": "ebay-820531615807",
+   "source": "eBay",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 24991,
+   "miles": 69,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/820531615807"
   },
   {
    "listing_id": "ebay-327521991000",
@@ -4004,16 +5084,16 @@
    "url": "https://www.ebay.com/itm/327521991000"
   },
   {
-   "listing_id": "ebay-820514349477",
+   "listing_id": "ebay-327523683010",
    "source": "eBay",
    "year": 2024,
-   "trim": "Long Range",
-   "price": 37950,
+   "trim": "RWD",
+   "price": 35340,
    "miles": null,
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.ebay.com/itm/820514349477"
+   "url": "https://www.ebay.com/itm/327523683010"
   },
   {
    "listing_id": "ebay-287811268481",
@@ -4026,6 +5106,18 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/287811268481"
+  },
+  {
+   "listing_id": "ebay-327526819178",
+   "source": "eBay",
+   "year": 2024,
+   "trim": "RWD",
+   "price": 35630,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.ebay.com/itm/327526819178"
   },
   {
    "listing_id": "ebay-327526454837",
@@ -4050,18 +5142,6 @@
    "location": "",
    "battery_ok": null,
    "url": "https://www.ebay.com/itm/820516665349"
-  },
-  {
-   "listing_id": "ebay-327526819178",
-   "source": "eBay",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 35630,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.ebay.com/itm/327526819178"
   },
   {
    "listing_id": "ebay-327523683104",
@@ -4304,30 +5384,6 @@
    "url": "https://www.craigslist.org/view/d/norco-2024-tesla-model-long-range/rGPgxWb58RG_DO6apvVcvw"
   },
   {
-   "listing_id": "cl-mCKNeMb48RGMpKRYU3dn1w",
-   "source": "Craigslist",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": 17999,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/mCKNeMb48RGMpKRYU3dn1w"
-  },
-  {
-   "listing_id": "cl-vBgKc8b48RGEgapJ8GnXSA",
-   "source": "Craigslist",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": 17999,
-   "miles": null,
-   "distance_mi": null,
-   "location": "",
-   "battery_ok": null,
-   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/vBgKc8b48RGEgapJ8GnXSA"
-  },
-  {
    "listing_id": "cl-lMXNa8b48RGKHMAUWKCVHg",
    "source": "Craigslist",
    "year": 2023,
@@ -4352,6 +5408,18 @@
    "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/jvahZ8b48RG_mNeoufAgTA"
   },
   {
+   "listing_id": "cl-ZFweZMb48RGzpMUe7J4fZA",
+   "source": "Craigslist",
+   "year": 2023,
+   "trim": "Unconfirmed",
+   "price": 17999,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/ZFweZMb48RGzpMUe7J4fZA"
+  },
+  {
    "listing_id": "cl-5oX_Xsb48RG_mNeoufAgTA",
    "source": "Craigslist",
    "year": 2023,
@@ -4364,7 +5432,7 @@
    "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/5oX_Xsb48RG_mNeoufAgTA"
   },
   {
-   "listing_id": "cl-ZFweZMb48RGzpMUe7J4fZA",
+   "listing_id": "cl-mCKNeMb48RGMpKRYU3dn1w",
    "source": "Craigslist",
    "year": 2023,
    "trim": "Unconfirmed",
@@ -4373,7 +5441,19 @@
    "distance_mi": null,
    "location": "",
    "battery_ok": null,
-   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/ZFweZMb48RGzpMUe7J4fZA"
+   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/mCKNeMb48RGMpKRYU3dn1w"
+  },
+  {
+   "listing_id": "cl-vBgKc8b48RGEgapJ8GnXSA",
+   "source": "Craigslist",
+   "year": 2023,
+   "trim": "Unconfirmed",
+   "price": 17999,
+   "miles": null,
+   "distance_mi": null,
+   "location": "",
+   "battery_ok": null,
+   "url": "https://www.craigslist.org/view/d/pacoima-2023-tesla-model-4dr-sedan-no/vBgKc8b48RGEgapJ8GnXSA"
   },
   {
    "listing_id": "cl-ZKSPpwv48RGX3NKeRF8J7A",
@@ -4460,18 +5540,6 @@
    "url": "https://www.craigslist.org/view/d/rosemead-2024-tesla-model-long-range/q6xqp19TzrSnYANALv8to5"
   },
   {
-   "listing_id": "fb-4171089213026021",
-   "source": "Facebook",
-   "year": 2024,
-   "trim": "Unconfirmed",
-   "price": 31500,
-   "miles": 17088,
-   "distance_mi": null,
-   "location": "Los Angeles, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/4171089213026021/"
-  },
-  {
    "listing_id": "fb-3028580644145809",
    "source": "Facebook",
    "year": 2022,
@@ -4484,28 +5552,16 @@
    "url": "https://www.facebook.com/marketplace/item/3028580644145809/"
   },
   {
-   "listing_id": "fb-1152726270694033",
+   "listing_id": "fb-4171089213026021",
    "source": "Facebook",
-   "year": 2022,
-   "trim": "RWD",
-   "price": 16800,
-   "miles": 31963,
+   "year": 2024,
+   "trim": "Unconfirmed",
+   "price": 31500,
+   "miles": 17088,
    "distance_mi": null,
-   "location": "Burbank, CA",
+   "location": "Los Angeles, CA",
    "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1152726270694033/"
-  },
-  {
-   "listing_id": "fb-1174042272182045",
-   "source": "Facebook",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 23900,
-   "miles": 34000,
-   "distance_mi": null,
-   "location": "Huntington Beach, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1174042272182045/"
+   "url": "https://www.facebook.com/marketplace/item/4171089213026021/"
   },
   {
    "listing_id": "fb-991368623743700",
@@ -4518,54 +5574,6 @@
    "location": "Irvine, CA",
    "battery_ok": null,
    "url": "https://www.facebook.com/marketplace/item/991368623743700/"
-  },
-  {
-   "listing_id": "fb-4650500941883360",
-   "source": "Facebook",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": 24500,
-   "miles": 43000,
-   "distance_mi": null,
-   "location": "Garden Grove, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/4650500941883360/"
-  },
-  {
-   "listing_id": "fb-4764537150448508",
-   "source": "Facebook",
-   "year": 2022,
-   "trim": "Unconfirmed",
-   "price": 14280,
-   "miles": 194300,
-   "distance_mi": null,
-   "location": "Los Angeles, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/4764537150448508/"
-  },
-  {
-   "listing_id": "fb-1056602974088674",
-   "source": "Facebook",
-   "year": 2023,
-   "trim": "Unconfirmed",
-   "price": 12900,
-   "miles": 30000,
-   "distance_mi": null,
-   "location": "Montebello, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1056602974088674/"
-  },
-  {
-   "listing_id": "fb-1458789246253286",
-   "source": "Facebook",
-   "year": 2023,
-   "trim": "Long Range",
-   "price": 17200,
-   "miles": 50439,
-   "distance_mi": null,
-   "location": "North Hollywood, CA",
-   "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/1458789246253286/"
   },
   {
    "listing_id": "fb-1731580434777872",
@@ -4592,16 +5600,112 @@
    "url": "https://www.facebook.com/marketplace/item/3287840828273046/"
   },
   {
-   "listing_id": "fb-2392939354879730",
+   "listing_id": "fb-2382276905961558",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 22999,
+   "miles": 51500,
+   "distance_mi": null,
+   "location": "Los Angeles, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/2382276905961558/"
+  },
+  {
+   "listing_id": "fb-1174042272182045",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 23900,
+   "miles": 34000,
+   "distance_mi": null,
+   "location": "Huntington Beach, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1174042272182045/"
+  },
+  {
+   "listing_id": "fb-1736504944219927",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 16995,
+   "miles": 127589,
+   "distance_mi": null,
+   "location": "Hawthorne, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1736504944219927/"
+  },
+  {
+   "listing_id": "fb-1056602974088674",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "Unconfirmed",
+   "price": 12900,
+   "miles": 30000,
+   "distance_mi": null,
+   "location": "Montebello, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1056602974088674/"
+  },
+  {
+   "listing_id": "fb-1152726270694033",
    "source": "Facebook",
    "year": 2022,
-   "trim": "Unconfirmed",
-   "price": 18500,
-   "miles": 33604,
+   "trim": "RWD",
+   "price": 16800,
+   "miles": 31963,
    "distance_mi": null,
-   "location": "Buena Park, CA",
+   "location": "Burbank, CA",
    "battery_ok": null,
-   "url": "https://www.facebook.com/marketplace/item/2392939354879730/"
+   "url": "https://www.facebook.com/marketplace/item/1152726270694033/"
+  },
+  {
+   "listing_id": "fb-29500798092875476",
+   "source": "Facebook",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 24250,
+   "miles": 78000,
+   "distance_mi": null,
+   "location": "South Pasadena, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/29500798092875476/"
+  },
+  {
+   "listing_id": "fb-4650500941883360",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "Unconfirmed",
+   "price": 24500,
+   "miles": 43000,
+   "distance_mi": null,
+   "location": "Garden Grove, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/4650500941883360/"
+  },
+  {
+   "listing_id": "fb-2072343616813128",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 21500,
+   "miles": 82000,
+   "distance_mi": null,
+   "location": "West Hills, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/2072343616813128/"
+  },
+  {
+   "listing_id": "fb-1115071234567971",
+   "source": "Facebook",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 24900,
+   "miles": 65800,
+   "distance_mi": null,
+   "location": "Sherman Oaks, CA",
+   "battery_ok": null,
+   "url": "https://www.facebook.com/marketplace/item/1115071234567971/"
   },
   {
    "listing_id": "fb-1215849577834610",
@@ -4652,6 +5756,30 @@
    "url": "https://www.cargurus.com/details/461933284"
   },
   {
+   "listing_id": "cg-462339763",
+   "source": "CarGurus",
+   "year": 2022,
+   "trim": "Long Range",
+   "price": 24536,
+   "miles": 84832,
+   "distance_mi": 20,
+   "location": "Montclair, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/462339763"
+  },
+  {
+   "listing_id": "cg-462612209",
+   "source": "CarGurus",
+   "year": 2022,
+   "trim": "RWD",
+   "price": 25367,
+   "miles": 49771,
+   "distance_mi": 56,
+   "location": "Victorville, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/462612209"
+  },
+  {
    "listing_id": "cg-462870573",
    "source": "CarGurus",
    "year": 2023,
@@ -4676,16 +5804,16 @@
    "url": "https://www.cargurus.com/details/463025272"
   },
   {
-   "listing_id": "cg-463451447",
+   "listing_id": "cg-463347716",
    "source": "CarGurus",
    "year": 2023,
    "trim": "RWD",
-   "price": 23764,
-   "miles": 81137,
-   "distance_mi": 20,
-   "location": "Montclair, CA",
+   "price": 28499,
+   "miles": 24797,
+   "distance_mi": 27,
+   "location": "Laguna Hills, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/463451447"
+   "url": "https://www.cargurus.com/details/463347716"
   },
   {
    "listing_id": "cg-463717169",
@@ -4722,6 +5850,18 @@
    "location": "Costa Mesa, CA",
    "battery_ok": null,
    "url": "https://www.cargurus.com/details/463717172"
+  },
+  {
+   "listing_id": "cg-464637383",
+   "source": "CarGurus",
+   "year": 2023,
+   "trim": "RWD",
+   "price": 25500,
+   "miles": 54951,
+   "distance_mi": 55,
+   "location": "Murrieta, CA",
+   "battery_ok": null,
+   "url": "https://www.cargurus.com/details/464637383"
   },
   {
    "listing_id": "cg-465015960",
@@ -4772,52 +5912,40 @@
    "url": "https://www.cargurus.com/details/465421661"
   },
   {
-   "listing_id": "cg-465745813",
+   "listing_id": "cg-465653019",
    "source": "CarGurus",
    "year": 2023,
    "trim": "RWD",
-   "price": 27929,
-   "miles": 50511,
-   "distance_mi": 99,
-   "location": "La Mesa, CA",
+   "price": 25784,
+   "miles": 34633,
+   "distance_mi": 20,
+   "location": "Montclair, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/465745813"
+   "url": "https://www.cargurus.com/details/465653019"
   },
   {
-   "listing_id": "cg-465975507",
+   "listing_id": "cg-465968186",
    "source": "CarGurus",
    "year": 2022,
-   "trim": "RWD",
-   "price": 26084,
-   "miles": 44904,
-   "distance_mi": 91,
-   "location": "San Diego, CA",
+   "trim": "Long Range",
+   "price": 23824,
+   "miles": 81206,
+   "distance_mi": 52,
+   "location": "Lancaster, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/465975507"
+   "url": "https://www.cargurus.com/details/465968186"
   },
   {
-   "listing_id": "cg-466104210",
-   "source": "CarGurus",
-   "year": 2024,
-   "trim": "RWD",
-   "price": 37102,
-   "miles": 20559,
-   "distance_mi": 8,
-   "location": "Bellflower, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/466104210"
-  },
-  {
-   "listing_id": "cg-466557670",
+   "listing_id": "cg-466318890",
    "source": "CarGurus",
    "year": 2023,
    "trim": "RWD",
-   "price": 28080,
-   "miles": 31627,
-   "distance_mi": 46,
-   "location": "Valencia, CA",
+   "price": 25584,
+   "miles": 41683,
+   "distance_mi": 26,
+   "location": "Norco, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/466557670"
+   "url": "https://www.cargurus.com/details/466318890"
   },
   {
    "listing_id": "cg-466668048",
@@ -4832,29 +5960,17 @@
    "url": "https://www.cargurus.com/details/466668048"
   },
   {
-   "listing_id": "cg-467017811",
+   "listing_id": "cg-467722134",
    "source": "CarGurus",
    "year": 2023,
    "trim": "RWD",
-   "price": 28616,
-   "miles": 30328,
-   "distance_mi": 23,
-   "location": "Beverly Hills, CA",
+   "price": 22120,
+   "miles": 97916,
+   "distance_mi": 12,
+   "location": "Garden Grove, CA",
    "battery_ok": null,
-   "url": "https://www.cargurus.com/details/467017811"
-  },
-  {
-   "listing_id": "cg-467780294",
-   "source": "CarGurus",
-   "year": 2023,
-   "trim": "RWD",
-   "price": 29999,
-   "miles": 20900,
-   "distance_mi": 87,
-   "location": "San Diego, CA",
-   "battery_ok": null,
-   "url": "https://www.cargurus.com/details/467780294"
+   "url": "https://www.cargurus.com/details/467722134"
   }
  ],
- "finished_at": "2026-12-27T14:20:24+00:00"
+ "finished_at": "2026-12-28T01:23:25+00:00"
 }
